@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quietstack-labs.github.io/savings-challenge-2027/sitemap.xml

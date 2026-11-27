@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>52-Week Savings Challenge 2027 – Free Printable Chart &amp; Tracker</title>
+<meta name="description" content="Free 52-week money saving challenge for 2027. Pick classic, reverse, biweekly or a custom goal ($1,000, $5,000, $10,000), get dated deposits, tick off each week, print or download CSV. No sign-up.">
+<link rel="canonical" href="https://quietstack-labs.github.io/savings-challenge-2027/">
+<meta property="og:title" content="52-Week Savings Challenge 2027 – Free Printable Tracker">
+<meta property="og:description" content="Build your 2027 savings challenge in seconds: classic $1,378, reverse, biweekly or any goal. Printable and private.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://quietstack-labs.github.io/savings-challenge-2027/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"52-Week Savings Challenge 2027","url":"https://quietstack-labs.github.io/savings-challenge-2027/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much do you save with the 52-week challenge?","acceptedAnswer":{"@type":"Answer","text":"The classic version saves $1 in week 1, $2 in week 2 and so on up to $52 in week 52, for a total of $1,378. Starting at $5 per week step saves $6,890 and $10 saves $13,780."}},
+{"@type":"Question","name":"What is the reverse 52-week challenge?","acceptedAnswer":{"@type":"Answer","text":"You start with the largest deposit ($52) in January and finish with $1 in December, so the hard weeks happen before holiday spending."}},
+{"@type":"Question","name":"Can I save a custom goal like $5,000 or $10,000 in 2027?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose 'Reach a goal' and enter any amount. The tool splits it into even or gradually increasing weekly or biweekly deposits that add up exactly to your goal."}},
+{"@type":"Question","name":"Is my data stored anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The tracker runs in your browser. Progress is kept in your browser and in the share link only. No accounts, cookies or analytics."}}
+]}]}
+</script>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d2433;--mut:#5b6478;--card:#fff;--line:#e4e1d8;--acc:#127a5b;--acc2:#e8f5ef}
+@media (prefers-color-scheme:dark){:root{--bg:#12151c;--fg:#e8eaf0;--mut:#9aa3b5;--card:#1a1f29;--line:#2c3342;--acc:#41c497;--acc2:#163328}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 48px}h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}h2{margin-top:2em}
+.lead{color:var(--mut)}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}label{display:flex;flex-direction:column;font-size:.85rem;color:var(--mut);gap:4px}
+input,select{font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}button,.btn{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+button.ghost{background:transparent;color:var(--acc)}.prog{height:10px;background:var(--acc2);border-radius:6px;overflow:hidden;margin-top:8px}#bar{height:100%;background:var(--acc);width:0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}tr.done td{color:var(--mut);text-decoration:line-through}tr.done td:first-child{text-decoration:none}
+.scroll{overflow-x:auto}.promo{border-color:var(--acc);background:var(--acc2)}.links a{display:block;padding:10px 0;color:var(--fg)}.links span{display:block;color:var(--mut);font-size:.9rem}
+details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:600}footer{color:var(--mut);font-size:.85rem;margin-top:32px}a{color:var(--acc)}
+@media print{.noprint,footer,.promo,details,h2{display:none!important}body{background:#fff;color:#000}.card{border:0;padding:0}tr.done td{color:#000}}
+</style>
+</head>
+<body>
+<main>
+<p class="lead noprint">Free tool · updated for 2027</p>
+<h1>52-Week Savings Challenge 2027</h1>
+<p class="lead">Pick a challenge style, get a dated deposit for every week (or every two weeks) of 2027, then tick each one off. Print it for the fridge or keep it here; your progress stays in your browser.</p>
+
+<section class="card noprint">
+<form id="cfg" onsubmit="return false">
+<label>Challenge style
+<select name="mode">
+<option value="classic">Classic (+$1 each week)</option>
+<option value="reverse">Reverse (biggest first)</option>
+<option value="fixed">Same amount every time</option>
+<option value="goal-even">Reach a goal – even deposits</option>
+<option value="goal-ramp">Reach a goal – increasing deposits</option>
+</select></label>
+<label id="baseWrap">Step / amount<input name="base" type="number" min="0" step="0.01" inputmode="decimal"></label>
+<label id="goalWrap" hidden>Savings goal<input name="goal" type="number" min="0" step="1" inputmode="decimal"></label>
+<label>Number of deposits<input name="periods" type="number" min="1" max="104"></label>
+<label>How often<select name="frequency"><option value="weekly">Weekly</option><option value="biweekly">Every 2 weeks (paydays)</option></select></label>
+<label>First deposit<input name="start" type="date"></label>
+<label>Currency symbol<input name="cur" maxlength="3"></label>
+</form>
+<div class="btns"><button id="print" type="button">Print chart</button><button id="csv" type="button" class="ghost">Download CSV</button><button id="share" type="button" class="ghost">Copy share link</button><button id="reset" type="button" class="ghost">Clear ticks</button></div>
+</section>
+
+<section class="card">
+<p id="summary" aria-live="polite"></p>
+<div class="prog"><div id="bar"></div></div>
+<div class="scroll"><table><thead><tr><th>✓</th><th>#</th><th>Date</th><th>Deposit</th><th>Total</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+
+<section class="card promo noprint">
+<b>Turn the challenge into a full 2027 money plan.</b>
+<p>The <b>2027 Life &amp; Money Planner</b> (Excel/Google Sheets + printable PDF) has a monthly budget, sinking funds, debt payoff and a savings-goal tracker that this challenge plugs straight into. Cyber Week: 40% off with code CYBER40.</p>
+<a class="btn" href="https://playmaster72.gumroad.com/l/planner-2027?offer_code=CYBER40">Get the 2027 planner (40% off)</a>
+</section>
+
+<h2>Popular 2027 challenge totals</h2>
+<div class="scroll"><table>
+<thead><tr><th>Challenge</th><th>Week 1</th><th>Week 52</th><th>2027 total</th></tr></thead>
+<tbody>
+<tr><td>Classic $1 step</td><td>$1</td><td>$52</td><td>$1,378</td></tr>
+<tr><td>$2 step</td><td>$2</td><td>$104</td><td>$2,756</td></tr>
+<tr><td>$5 step</td><td>$5</td><td>$260</td><td>$6,890</td></tr>
+<tr><td>$10 step</td><td>$10</td><td>$520</td><td>$13,780</td></tr>
+<tr><td>$5,000 goal, even</td><td>$96.15</td><td>$96.35</td><td>$5,000</td></tr>
+<tr><td>$10,000 goal, 26 paydays</td><td>$384.61</td><td>$384.75</td><td>$10,000</td></tr>
+</tbody></table></div>
+
+<h2>Questions</h2>
+<details><summary>How much do you save with the 52-week challenge?</summary><p>The classic version saves $1 in week 1, $2 in week 2 and so on up to $52, for $1,378 in total. A $5 step saves $6,890 and a $10 step saves $13,780.</p></details>
+<details><summary>What is the reverse challenge?</summary><p>You start with the largest deposit in January and end with the smallest in December, so the expensive weeks are behind you before the holidays.</p></details>
+<details><summary>Can I match deposits to my paydays?</summary><p>Yes. Choose "Every 2 weeks" and set 26 deposits starting on your first 2027 payday.</p></details>
+<details><summary>When should I start?</summary><p>The default is Monday, January 4, 2027, but you can start on any date; the schedule simply runs for the number of deposits you choose.</p></details>
+<details><summary>Is my data stored anywhere?</summary><p>No. Everything runs in your browser. Progress is saved in your browser and in the share link only. No accounts, cookies or analytics.</p></details>
+
+<h2 class="noprint">More free tools &amp; planners</h2>
+<div class="links noprint">
+<a href="https://quietstack-labs.github.io/holiday-tipping-2026/"><b>Holiday Tipping Calculator 2026</b><span>How much to tip your mail carrier, sitter, teacher and others.</span></a>
+<a href="https://quietstack-labs.github.io/secret-santa-kit-2026/"><b>Free Secret Santa Generator</b><span>Draw names online with exclusions.</span></a>
+<a href="https://playmaster72.gumroad.com/l/holiday-planner-2026?offer_code=CYBER40"><b>Holiday Gift &amp; Budget Planner 2026</b><span>Keep December spending on track.</span></a>
+</div>
+
+<footer>52-Week Savings Challenge 2027 by <a href="https://quietstack-labs.github.io/">QuietStack Labs</a> · No cookies, no analytics · <a href="https://github.com/quietstack-labs/savings-challenge-2027">Source</a> · Not financial advice.</footer>
+</main>
+<script src="challenge.js"></script>
+<script>Challenge.initUI(document);</script>
+</body>
+</html>
